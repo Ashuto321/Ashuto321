@@ -10,8 +10,6 @@
 
 - 📫 How to reach me **jackworth970@gmail.com**
 
-- 📄 Know about my experiences(Resume) **[https://github.com/Ashuto321/Ashuto321/blob/de8378aa151d0e33a692afd49d89e22e0b0025e3/Ashutosh_Pandey.pdf](https://github.com/Ashuto321/Ashuto321/blob/de8378aa151d0e33a692afd49d89e22e0b0025e3/Ashutosh_Pandey.pdf)**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/Ashuto321" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Ashuto321" height="30" width="40" /></a>
