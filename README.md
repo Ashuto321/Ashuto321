@@ -18,11 +18,6 @@ I build production GenAI systems for enterprise clients: RAG pipelines and agent
 | Cloud & DevOps | AWS, GCP, Docker, Git, Linux |
 | ML | PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy |
 
-## Selected Work
-- **SharePoint-to-RAG agent:** keeps answers in sync with changing documents (global investment bank)
-- **Policy compliance chatbot:** RAG grounded in source policy text (global aerospace IT provider)
-- **Medical knowledge agent:** LangGraph routing between an internal knowledge base and web search via MCP (medical-device company)
-- **ATS resume tracker:** parses, matches and ranks resumes with Gemini (Big-4 consulting firm)
 
 *Client names are confidential, so projects are described by domain.*
 
